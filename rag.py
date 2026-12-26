@@ -67,9 +67,9 @@ while True:
 
 # Example Questions
 
-# What's the alarm code?
-# Who do i call if the espresso machine breaks?
-# Can ii bring my dog inside?
-# How much PTO do i get?
-# What's the signature drink?
-# Is the cafe open on Christmas?
+# 1. Where is Aetheris Orbital Logistics's primary mission control facility located?
+# 2. What is the maximum allowable ambient temperature inside Bunkers C or D?
+# 3. What is the Security Operations Center (SOC) hotline extension?
+# 4. How many days of paid time off (PTO) do full-time employees accrue per 
+# calendar year, and what is the carryover cap?
+# 5. Where is Assembly Point Beta at the Heraklion Mission Control Center?
